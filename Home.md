@@ -23,7 +23,8 @@ html
    <body>
        <h1>Поздравляем всех с Днем Рождения Департамента!</h1>
        <p></p>
-       <img src= alt=> (https://github.com/user-attachments/assets/38027fd5-4efb-4b36-8373-6351f6a69266)
+       <img src= alt=> ![ДР](https://github.com/user-attachments/assets/312ede6d-fc8f-40ae-be44-66835753078c)
+
 
     
    </body>
