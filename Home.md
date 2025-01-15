@@ -1,11 +1,11 @@
-![](file:///C:/Users/Пользователь/Desktop/DDPDFO.html)html
+html
 
    <!DOCTYPE html>
    <html lang="ru">
    <head>
        <meta charset="UTF-8">
        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-       <title>Мой сайт с фото</title>
+       <title></title>
        <style>
            body {
                font-family: Arial, sans-serif;
@@ -23,7 +23,7 @@
    <body>
        <h1>Поздравляем всех с Днем Рождения Департамента!</h1>
        <p></p>
-       <img src= c:\Users\Пользователь\Desktop\ДР.jpg alt=>
+       <img src=(file:///C:/Users/Пользователь/Desktop/DDPDFO.html) alt=>
     
    </body>
    </html>
