@@ -27,4 +27,3 @@ html
     
    </body>
    </html>
-![ДР](https://github.com/user-attachments/assets/37afc7f1-5b5a-43b5-9c23-d65606cc46f3)
